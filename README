@@ -1,0 +1,31 @@
+# YouTube → MP3 Downloader
+
+Prosta aplikacja desktopowa napisana w Pythonie z użyciem Tkinter, która umożliwia pobieranie audio z YouTube i zapisywanie go jako plik MP3.
+
+---
+
+## Opis
+
+Aplikacja pozwala:
+- wkleić link do filmu z YouTube
+- wybrać folder zapisu
+- pobrać audio i automatycznie przekonwertować je do MP3
+
+Proces pobierania odbywa się w osobnym wątku, dzięki czemu interfejs pozostaje responsywny.
+
+---
+
+## Wymagania
+
+- Python 3.8 lub nowszy
+- yt-dlp
+- FFmpeg (wymagany do konwersji audio)
+
+---
+
+## Instalacja
+
+### 1. Zainstaluj bibliotekę yt-dlp
+
+```bash
+pip install yt-dlp
